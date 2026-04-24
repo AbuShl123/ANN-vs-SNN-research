@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Animations</title>
+    <style>
+        body {
+            background-color: black
+        }
+
+        h2 {
+            color: white
+        }
+
+        .outer_container {
+            display: flex;
+            justify-content: space-evenly;
+        }
+    </style>
+</head>
+<body>
+    <div class="outer_container">
+        <div class="item">
+            <h2>Rate coding</h2>
+            <video width="320" height="240" controls>
+                <source src="../animations/spike_rate_test1.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+
+        <div class="item">
+            <h2>Rate coding with gain = 0.25</h2>
+            <video width="320" height="240" controls>
+                <source src="../animations/spike_rate_test2.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+
+        <div class="item">
+            <h2>Latency coding</h2>
+            <video width="320" height="240" controls>
+                <source src="../animations/spike_latency_test.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+    </div>
+</body>
+</html>
